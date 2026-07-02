@@ -1,0 +1,45 @@
+{
+  "manifestVersion": 5,
+  "id": "com.muapi.adobe.uxp",
+  "name": "MuAPI AI Studio",
+  "version": "1.0.0",
+  "main": "index.html",
+  "host": [
+    {
+      "app": "PHXS",
+      "minVersion": "23.0.0"
+    },
+    {
+      "app": "AEFT",
+      "minVersion": "24.0.0"
+    },
+    {
+      "app": "PPRO",
+      "minVersion": "24.0.0"
+    }
+  ],
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "main-panel",
+      "label": {
+        "default": "MuAPI AI Studio"
+      },
+      "minimumSize": {
+        "width": 300,
+        "height": 450
+      },
+      "preferredDockSize": {
+        "width": 340,
+        "height": 650
+      }
+    }
+  ],
+  "requiredPermissions": {
+    "network": {
+      "domains": "all"
+    },
+    "localFileSystem": "fullAccess",
+    "clipboard": "readAndWrite"
+  }
+}
