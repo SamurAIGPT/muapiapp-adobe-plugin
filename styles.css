@@ -1,23 +1,23 @@
 /* Modern Adobe UXP Studio Theme (Higgsfield & Magnific Edition) */
 
 :root {
-  --bg-app: #0d0d12;
-  --panel-bg: #14141c;
-  --card-bg: #1a1a24;
-  --card-hover: #222230;
-  --input-bg: #101017;
+  --bg-app: #121212;
+  --panel-bg: #121212;
+  --card-bg: #1E1E1E;
+  --card-hover: #262626;
+  --input-bg: #181818;
   
-  --accent-primary: #6366f1;
-  --accent-secondary: #8b5cf6;
-  --accent-gradient: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
-  --accent-glow: rgba(99, 102, 241, 0.35);
+  --accent-primary: #3898ec;
+  --accent-secondary: #818cf8;
+  --accent-gradient: linear-gradient(135deg, #3898ec 0%, #818cf8 100%);
+  --accent-glow: rgba(56, 152, 236, 0.35);
 
-  --text-primary: #f3f4f6;
-  --text-secondary: #9ca3af;
-  --text-muted: #6b7280;
+  --text-primary: #E0E0E0;
+  --text-secondary: #B0B0B0;
+  --text-muted: #808080;
 
-  --border-color: rgba(255, 255, 255, 0.08);
-  --border-focus: rgba(99, 102, 241, 0.6);
+  --border-color: #333333;
+  --border-focus: rgba(56, 152, 236, 0.6);
 
   --success-color: #10b981;
   --warning-color: #f59e0b;
