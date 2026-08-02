@@ -2,6 +2,11 @@
 
 An official Adobe UXP (Unified Extensibility Platform) panel plugin for **MuAPI.ai**. This plugin enables designers, video editors, and animators to invoke AI background removal, super-resolution upscaling, text-to-image, image-to-image transformations, and video motion generation directly inside Adobe Creative Cloud apps.
 
+## Related Projects
+
+- [MuAPI](https://muapi.ai) — Unified API for image, video, and audio generation across hundreds of AI models. Browse [specialized apps](https://muapi.ai/docs/specialized-apps) or test models in the [playground](https://muapi.ai/playground).
+- [muapi-comfyui](https://github.com/SamurAIGPT/muapi-comfyui) — ComfyUI nodes for the same MuAPI model catalog.
+
 ---
 
 ## Supported Adobe Host Applications
